@@ -76,7 +76,7 @@ Explore Customer Sentiment Analysis:
 
 Website: https://www.clariv.ai/
 
-Email: support@clariv.ai
+Email: marketing@clariv.ai
 
 ---
 
